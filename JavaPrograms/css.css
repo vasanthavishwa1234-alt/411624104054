@@ -11,9 +11,15 @@ body{
     weight: 500px;
 } */
 img{
-     height: 500px;
-    weight: 500px;
+     height: auto;
+    weight: 100%;
     border-radius: 100px;
+}
+@media(max-width: 600px){
+    img{
+        height: auto;
+        weight: 100%;
+    }
 }
 video{
     height: 500px;
@@ -42,8 +48,16 @@ button{
 }
 nav{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 100px;
+}
+@media(min-width: 1024px){
+    nav{
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    }
+    
 }
 #p1{
     font-style: normal;
@@ -81,7 +95,13 @@ pclass{
 }
 .grid{
     display: grid;
-    grid-template-columns: 33% 33% 33%;
+   
+}
+@media(min-width: 1024px){
+    .grid{
+        display: grid;
+        grid-template-rows: 33% 33% 33%;
+    }
 }
 #one{
     grid-row: 1/2;
