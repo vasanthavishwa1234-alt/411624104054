@@ -1,23 +1,16 @@
 import java.util.Scanner;
 
-public class Test{
-    public static void main(String[] args){
+public class Test {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter Number of rows");
-        int n = sc.nextInt();
+        System.out.println("Enter a string:");
+        String str = sc.nextLine();
 
-           for(int i=1;i<=n;i++){
-            for(int j=1;j<=n;j++){
-            if (i == 1 || i == n ||j== 1 ||j== n) {
-                    System.out.print("* ");
-                } else {
-                    System.out.print("  ");
-                }
-            }
-            System.out.println();
+        for (int i = 0; i < str.length(); i++) {
+            System.out.println(str.charAt(i));
         }
 
-      
+        sc.close();
     }
 }
