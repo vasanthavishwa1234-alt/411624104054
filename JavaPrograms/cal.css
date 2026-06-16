@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.calculator{
+    background-color:cornsilk;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black  ;
+    padding: 20px;
+}
+.buttons-grid{
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: auto;
+    margin: auto;   
+    gap: 0.5px;
+    margin-top: 3px;
+}
+.inp{
+    padding: 4px;
+    background-color: blueviolet;
+
+}
